@@ -1,0 +1,3 @@
+.snakemake/
+metrics/
+*.html

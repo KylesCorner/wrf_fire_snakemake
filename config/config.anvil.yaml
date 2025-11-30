@@ -1,0 +1,11 @@
+# directories
+scratch_dir: "/anvil/scratch/x-kkrstulich/wrf_runs"
+wps_dir: "/anvil/projects/x-cis250773/kyle_krstulich/WPS"
+wrf_dir: "/anvil/projects/x-cis250773/kyle_krstulich/WRF/run"
+wps_namelist_template: "templates/namelist.wps"
+wrf_namelist_template: "/anvil/projects/x-cis250773/kyle_krstulich/wrf_fire/templates/namelist.input"
+wps_geogrid_exe: "/anvil/projects/x-cis250773/kyle_krstulich/WPS/geogrid.exe"
+env_script: "/anvil/projects/x-cis250773/kyle_krstulich/wrf_fire/scripts/netcdf_load.sh"
+fires_csv: "/anvil/projects/x-cis250773/kyle_krstulich/wrf_fire/scripts/fires.csv"
+prepare_namelist_script: "/anvil/projects/x-cis250773/kyle_krstulich/wrf_fire/scripts/prepare_namelist.py"
+

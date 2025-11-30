@@ -1,0 +1,6 @@
+use-conda: false
+jobs: 1
+local-cores: 1
+latency-wait: 60
+rerun-incomplete: true
+
