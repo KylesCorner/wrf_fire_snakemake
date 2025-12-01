@@ -26,7 +26,7 @@ if max_fires is not None:
 
 
 
-include: "workflow/rules/resources.slurm.smk"
+include: "workflow/resources.slurm.smk"
 include: "workflow/rules/prepare_namelist.smk"
 include: "workflow/rules/wrf.smk"
 

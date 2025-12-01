@@ -1,4 +1,4 @@
-rule generate_namelist:
+rule prepare_namelist:
     input:
         template = config["wrf_namelist_template"],
         csv      = config["fires_csv"],
